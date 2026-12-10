@@ -1,3 +1,92 @@
 \usepackage{amsmath,amsfonts,amsthm}
 \usepackage{graphicx}
 \usepackage{amssymb}
+\usepackage{latexsym}
+\usepackage{amsmath}
+\usepackage{amscd}
+\usepackage{amssymb}
+\usepackage{eurosym}
+%\usepackage{lgrind}
+\usepackage[utf8]{inputenc}%idem
+\usepackage[english,brazil]{babel}
+\usepackage{indentfirst}
+\usepackage{xspace}
+\usepackage{color}
+\usepackage{psfrag}
+\usepackage{mathrsfs}
+\usepackage{upgreek} % letra grega nao fica em italico
+\usepackage{makeidx} % indice remissivo \makeindex
+\usepackage{fancyhdr}
+\usepackage{fancybox}
+\usepackage[rm]{titlesec}
+\usepackage{float}  
+\usepackage[dvipsnames]{xcolor}% H insere figura exatamente no local
+\usepackage{amsfonts, amsthm, amscd}
+\usepackage{bezier}
+\usepackage{biocon}
+\usepackage[colorlinks]{hyperref}%ativa a cria??o de links
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{multicol}
+\onehalfspacing % espaçamento
+\renewcommand\normalsize{\fontsize{14pt}{16pt}\selectfont} % redefinição do tamanho da fonte
+\theoremstyle{plain}
+\newtheorem{thm}{Teorema}[section]
+\newtheorem{lem}[thm]{Lema}
+\newtheorem{prop}[thm]{Proposição}
+\newtheorem{cor}[thm]{Corolário}
+
+\theoremstyle{definition}
+\newtheorem{defn}{Definição}[section]
+\newtheorem{conj}{Conjetura}[section]
+\newtheorem{exam}{Exemplo}[section]
+\newtheorem{exer}{Exercício}[section]
+
+\theoremstyle{remark}
+\newtheorem*{rem}{Observação}
+\newtheorem*{note}{Nota}
+
+
+
+\def\imag{i}
+\def\C{\mathbb C}
+\def\R{\mathbb R}
+\def\K{\mathbb K}
+\def\Z{\mathbb Z}
+\def\N{\mathbb N}
+\def\dim{\operatorname{dim}}
+\def\rank{\operatorname{rank}}
+\def\codim{\operatorname{codim}}
+\def\sign{\operatorname{sign}}
+\def\ind{\operatorname{ind}}
+\def\id{\operatorname{id}}
+\def\ord{\operatorname{ord}}
+\def\im{\operatorname{Im}}
+\def\Eu{\operatorname{Eu}}
+\def\A{\mathscr A}
+\newcommand{\sen}{\rm{\hspace*{0.05cm}sen\hspace*{0.05cm}}}
+\newcommand{\tg}{\rm{\hspace*{0.05cm}tg\hspace*{0.05cm}}}
+\newcommand{\ctg}{\rm{\hspace*{0.05cm}ctg\hspace*{0.05cm}}}
+\newcommand{\mmx}{\rm{\hspace*{0.05cm}máx\hspace*{0.05cm}}}
+\newcommand{\mmn}{\rm{\hspace*{0.05cm}mín\hspace*{0.05cm}}}
+
+\newenvironment{prova}
+{{\em{\noindent \textbf{Proof:} }}}
+%%{{\em{\noindent \textbf{Demonstra\c{c}\~{a}o:} }}\\[.5ex]}
+{\hfill $\square$}
+\newcommand{\cqd}{\hfill{\vrule height 1.5ex width 1.5ex depth -.1ex}}
+
+\setlength{\topmargin}{-0.1 in} \setlength{\textwidth}{16cm}
+\setlength{\textheight}{23cm} \setlength{\oddsidemargin}{-0.2cm}
+\setlength{\evensidemargin}{-0.2cm}
+
+\newenvironment{sol}
+{{{\noindent \it{Solu\c{c}\~{a}o:} }}}
+%%{{\em{\noindent \textbf{Demonstra\c{c}\~{a}o:} }}\\[.5ex]}
+{\hfill $\square$}
+%\newcommand{\cqd}{\hfill{\vrule height 1.5ex width 1.5ex depth -.1ex}}
+
