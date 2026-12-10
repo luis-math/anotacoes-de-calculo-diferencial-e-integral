@@ -1,2 +1,134 @@
 \chapter{Números Reais}
-Escreva conteúdo
+Consideremos os seguintes conjuntos numéricos: $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{I}$ e $\mathbb{R}$.
+
+\begin{enumerate}
+    \item Conjunto de números naturais ($\mathbb{N}$):
+    \(\mathbb{N}=\{1,2,3,\ldots\}\)
+    \item Conjunto dos números inteiros  ($\mathbb{Z}$):
+    \(\mathbb{Z}=\{\ldots,-3,-2,-1,0, 1,2,3,\ldots\}\)
+    \item Conjunto de números racionais ($\mathbb{Q}$): 
+    
+    Conjunto formado por todos aqueles números que podem ser escritos na forma de fração.
+\[\mathbb{Q}=\{\frac{m}{n}\hspace{0.1cm}|\hspace{0.1cm} m, n\in {\mathbb Z}, n \neq 0\}\]
+\begin{itemize}
+    \item Soma:\[\frac{m}{n}+\frac{p}{q}=\frac{m\hspace{0.1cm}q+n\hspace{0.1cm}p}{nq}\]
+    \item Produto:\[\frac{m}{n}\hspace{0.1cm} \frac{p}{q}=\frac{m\hspace{0.1cm}p}{n\hspace{0.1cm}q}\]
+\end{itemize}
+Notação: Sejam $a, b\in \Z$, $b\neq 0$
+\begin{itemize}
+    \item $b^{-1}=\displaystyle{\frac{1}{b}}$, \hspace{0.2cm}$b \neq 0$
+    \item $\displaystyle{\frac{a}{b}=a\hspace{0.1cm}b^{-1}}$
+    \item $\displaystyle{\left(\frac{a}{b}\right)^{-1}=\frac{b}{a}}$
+\end{itemize}
+
+\item Conjunto de números irracionais ($\mathbb{Q}'$):
+
+São todos aqueles números que não podem ser escritos na forma de fração.
+
+\medskip
+
+Os seguintes números $\sqrt{2}$, $\sqrt{3}$, $\pi$, $e$ são números irracionais.
+
+\item Conjunto de números reais ($\mathbb{R}$):
+
+É o conjunto formado pela união dos conjuntos dos números racionais e irracionais.
+$$\mathbb{R}=\mathbb{Q}\cup \mathbb{Q}'$$ 
+\end{enumerate}
+
+Notemos que $\boxed{\mathbb{N}\subset \mathbb{Z}\subset \mathbb {Q} \subset \mathbb{R}}$
+
+\newpage
+
+\section{Propriedades dos números reais}
+{ Propriedades da soma}
+\begin{enumerate}
+    \item Se $a, b \in \R$ então $a+b \in \R$
+    \item Comutativa $a+b=b+a$
+    \item Associativa $a+(b+c)=(a+b)+c$
+    \item $0$ é o número neutro
+    $$a+0=a$$
+    \item O número oposto ao número $b \in \R$ é denotado por $-b$,  $$b+(-b)=0$$     
+\end{enumerate}
+
+{ Propriedades da multiplicação}
+\begin{enumerate}
+    \item Se $a, b \in \R$ então $a\cdot b \in \R$
+    \item Comutativa $a\cdot b=b \cdot a$
+    \item Associativa $a\cdot(b\cdot c)=(a\cdot b)\cdot c$
+    \item $1$ é o número unitário
+    $$a\cdot 1=a$$
+    \item O número inverso ao número $b \neq 0$ é denotado por $b^{-1}$,  $$b\cdot(b^{-1})=1$$  
+\end{enumerate}
+
+{Propriedade distributiva}: \hspace{0.2cm} $a\cdot(b+c)=a\cdot b+ a\cdot c$
+
+\newpage
+
+\begin{center}
+    \underline{ Produtos notáveis} 
+\end{center}
+\medskip
+
+Os produtos notáveis são expressões algébricas que facilitam cálculos e resoluções de equações, sendo fundamentais na álgebra.
+
+\begin{enumerate}
+    \item $(a+b)^2=a^2+2 \cdot a\cdot b+b^2$
+    \item $(a-b)^2=a^2-2 \cdot a\cdot b+b^2$
+    \item $(a+b)^3=a^3+3\cdot a^2 \cdot b+ 3 \cdot a \cdot b^2+b^3$
+    \item $(a-b)^3=a^3-3\cdot a^2 \cdot b+ 3 \cdot a \cdot b^2-b^3$
+    \item $(a+b)\cdot(a-b)=a^2-b^2$
+\end{enumerate}
+
+\newpage
+\begin{center}
+\underline{Desigualdades}
+\end{center}
+
+\medskip
+
+Denotemos com $\R_{+}$ o conjunto dos números reais positivos e com $\R_{-}$ o conjunto dos números reais negativos.
+\begin{enumerate}
+    \item $a<b$, lê-se $a$ {\bf é menor que} $b$, significa que $b-a\in \R_{+}$
+    \item $a>b$, lê-se $a$ {\bf é maior que} $b$, significa que $a-b\in \R_{+}$
+    \item $a\leq b$, lê-se $a$ {\bf é menor ou igual que} $b$, significa que $a<b$ ou $a=b$.
+    \item $a\geq b$, lê-se $a$ {\bf é maior ou igual que} $b$, significa que $a>b$ ou $a=b$.
+\end{enumerate}
+\medskip
+
+Propriedades das desigualdades:
+\begin{enumerate}
+    \item Se $a<b$ e $b<c$ então $a<c$
+    \item Se $a<b$ e $c \in \R$ então $a+c<b+c$
+    \item Se $a<b$ e $c\in \R_{+}$ então $a\cdot c<b\cdot c$
+    \item Se $a<b$ e $c\in \R_{-}$ então $a\cdot c>b\cdot c$
+    \item $|x|=a$, $a>0$ então $x=a$ ou $x=-a$
+    \item $|x|<a$, $a>0$, então $-a<x<a$
+    \item $|x|>a$, $a>0$ então $x>a$ ou $x<-a$
+\end{enumerate}
+
+\newpage
+\begin{center}
+\underline{ Intervalos}
+\end{center}
+
+\medskip
+
+Intervalos são conjuntos infinitos de números reais. Estes podem se apresentar nas seguintes formas:  
+\begin{enumerate}
+    \item Intervalo aberto
+    $(a,b)=\{x \in \R:\hspace{0.1cm} a < x < b\}$
+    \item Intervalo fechado
+    $[a,b]=\{x \in \R:\hspace{0.1cm} a \leq x \leq b\}$
+    \item Intervalo fechado à direita e aberto à esquerda
+    $$(a,b]=\{x \in \R:\hspace{0.1cm} a < x \leq b\}$$
+    \item Intervalo aberto à direita e fechado à esquerda
+    $$[a,b)=\{x \in \R:\hspace{0.1cm} a \leq x < b\}$$
+    \item Intervalos infinitos
+    \begin{itemize}
+        \item $(a,\infty)=\{x\in \R:\hspace{0.1cm} x>a\}$
+        \item $[a,\infty)=\{x\in \R:\hspace{0.1cm} x\geq a\}$
+        \item $(-\infty,b)=\{x\in \R:\hspace{0.1cm} x<b\}$
+        \item $(-\infty,b]=\{x\in \R:\hspace{0.1cm} x\leq b\}$
+        \item $(-\infty,\infty)=\R$
+    \end{itemize}
+\end{enumerate}
